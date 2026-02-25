@@ -129,6 +129,23 @@ export default function ProductCard({
                 />
               </div>
             </div>
+
+            {/* 쿠팡에서 보기 버튼 */}
+            {productUrl && productUrl !== '#' && (
+              <div className="mt-4">
+                <a
+                  href={productUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-lg transition-colors duration-200"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                  쿠팡에서 보기
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </div>
